@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env
+uploads/*
+!uploads/.gitkeep
+exports/*
+!exports/.gitkeep
+*.tsbuildinfo
+next-env.d.ts
+.venv/
+__pycache__/
